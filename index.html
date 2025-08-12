@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Carteirinha Estudantil - Estácio EAD</title>
+    <style>
+        :root {
+            --azul-estacio: #0056b3;
+            --verde-estacio: #228B22;
+            --bg-card: #f0f8ff;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-card);
+            margin: 0;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            max-width: 700px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-top: 8px solid var(--azul-estacio);
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .left, .right {
+            flex: 1;
+            min-width: 250px;
+            padding: 10px;
+        }
+        .logo {
+            display: block;
+            margin: 0 auto 20px;
+            max-width: 160px;
+        }
+        h1 {
+            color: var(--azul-estacio);
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        .photo {
+            width: 100%;
+            max-width: 180px;
+            height: 220px;
+            background-color: #ddd;
+            margin: 0 auto 20px;
+            border-radius: 8px;
+            background-image: url('/mnt/data/3f54f16b-de09-4ad7-a904-aa1c15171dd8.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .qr {
+            display: block;
+            margin: 20px auto 0;
+            max-width: 140px;
+        }
+        .info {
+            font-size: 15px;
+            margin: 8px 0;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .faculdade {
+            font-weight: bold;
+            color: var(--verde-estacio);
+            text-align: center;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        .assinatura {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .assinatura img {
+            max-width: 120px;
+        }
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- Lado esquerdo -->
+        <div class="left">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Est%C3%A1cio.svg/2560px-Est%C3%A1cio.svg.png" alt="Logotipo Estácio" class="logo" />
+            <div class="photo"></div>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://estacio.br" alt="QR Code" class="qr" />
+        </div>
+
+        <!-- Lado direito -->
+        <div class="right">
+            <h1>Carteirinha Estudantil</h1>
+            <div class="info"><strong>Nome:</strong> DANIELI CRISTINA GONCALES</div>
+            <div class="info"><strong>CPF:</strong> 425.674.278-64</div>
+            <div class="info"><strong>Matrícula:</strong> 2221274</div>
+            <div class="info"><strong>Data de Nascimento:</strong> 15/03/2001</div>
+            <div class="info"><strong>Curso:</strong> Bacharelado em Estética e Cosmética</div>
+            <div class="info"><strong>Código do Curso:</strong> 8452</div>
+            <div class="info"><strong>Modalidade:</strong> Graduação - EAD</div>
+            <div class="info"><strong>Polo:</strong> São José do Rio Preto - SP</div>
+            <div class="info"><strong>Situação:</strong> Ativo</div>
+            <div class="info"><strong>Data de Início:</strong> 01/02/2023</div>
+            <div class="info"><strong>Data Prevista de Conclusão:</strong> 15/12/2026</div>
+            <div class="info"><strong>Data de Emissão:</strong> 12/08/2025</div>
+            <div class="info"><strong>Validade:</strong> 12/08/2026</div>
+
+            <div class="assinatura">
+                <img src="https://via.placeholder.com/120x40?text=Assinatura" alt="Assinatura Digital" />
+                <div style="font-size: 12px;">Coordenação Acadêmica</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="faculdade">Estácio EAD</div>
+    <div class="footer">Documento digital de identificação estudantil - Uso exclusivo acadêmico</div>
+</body>
+</html>
